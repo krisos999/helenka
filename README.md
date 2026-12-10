@@ -43,4 +43,7 @@ Die Hinweise ordnen nur ein und ersetzen keinen Arztbesuch.
 Reines HTML, CSS und JavaScript ohne Build-Schritt. Offline-fähig über `sw.js`.
 Bei Änderungen in `sw.js` die `VERSION` erhöhen, damit Handys die neuen Dateien laden.
 
+Veröffentlicht wird der Branch `gh-pages` über GitHub Pages. Nach Änderungen auf `main` auch dorthin pushen:
+`git push origin main main:gh-pages`
+
 Lokal starten: `python3 -m http.server` im Ordner und http://localhost:8000 öffnen.
